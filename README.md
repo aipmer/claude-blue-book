@@ -4,7 +4,7 @@
 
 [在线沉浸阅读 (book.pmer.cn/claude/)](https://book.pmer.cn/claude/) | [下载中文版 PDF](./claude_blue_book_zh.pdf) | [Download English PDF](./claude_blue_book_en.pdf) | [AI 协作规则生成器](https://book.pmer.cn/generator) | [English Version](#english-version)
 
-> **版本 v1.0.0 · 资料核对至 2026 年 11 月 26 日**  
+> **版本 v1.0.0 · 更新于 2026年12月29日**
 > 聚焦需求沟通、方案规划、系统架构与高质量前端，深入 Claude 5.5 / Fable 5.2 与 Claude Code 五大原语（CLAUDE.md、Skills、Hooks、Subagents、MCP）、Whiteboards、/design 画板与 /ship 自动合并。
 >
 > 本指南为 [pmer.cn](https://pmer.cn) 主理人 Hunk Wu（[@ai_pmer](https://x.com/ai_pmer)）独立编写的开源工程实战手册，非官方出版物。
@@ -23,6 +23,7 @@
 - [Ch.08 最后一公里自动化：`/ship`、PR Steward 与团队治理防线](./claude/ch08_ship_pr_steward.md)
 - [Ch.09 商业化实战：基于 Claude 打造高客单价企业级审计与情报 SaaS](./claude/ch09_enterprise_saas.md)
 - [Ch.10 2026 前沿瞭望与产品冷思考：从 Claude Cowork 锐评到异步记忆演进](./claude/ch10_frontier_cowork_critique.md)
+- [Ch.11 Claude API 开放平台实战 · 让模型读取本地测试结果](./claude/ch11_open_platform.md)
 
 ---
 
@@ -51,7 +52,7 @@
 
 [Read Online (book.pmer.cn/en/claude/)](https://book.pmer.cn/en/claude/) | [Download English PDF](./claude_blue_book_en.pdf) | [Download Chinese PDF](./claude_blue_book_zh.pdf) | [Rules Generator](https://book.pmer.cn/en/generator)
 
-> **Version v1.0.0 · Verified November 26, 2026**  
+> **Version v1.0.0 · Updated December 29, 2026**
 > Focuses on requirements alignment, system architecture, high-craft frontend, long-horizon agent workflows, and safe legacy refactors with Claude 5.5, Hooks, Whiteboards, /design, and /ship.
 >
 > Independently authored by Hunk Wu ([pmer.cn](https://pmer.cn) / [@ai_pmer](https://x.com/ai_pmer)). Not affiliated with or endorsed by the model vendor.
@@ -68,6 +69,7 @@
 - [Ch.08 Closing the Last Mile: `/ship`, PR Steward & Team Governance](./en/claude/ch08_ship_pr_steward.md)
 - [Ch.09 Commercial ToB SaaS: High-Margin Code Auditing & Document Intelligence](./en/claude/ch09_enterprise_saas.md)
 - [Ch.10 2026 Frontier & Honest Critique: Claude Cowork, Computer Use & Async Memory](./en/claude/ch10_frontier_cowork_critique.md)
+- [Ch.11 Claude API in practice · Let Claude query a local test result](./en/claude/ch11_open_platform.md)
 
 ## Companion Kits & Resources
 
